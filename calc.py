@@ -1,7 +1,4 @@
-# W razie potrzeby wprowadź dodatkowe zmiany lub dodaj funkcje
-
 def myCalculator(inputString):
-    # Znajdź operator w ciągu
     operators = ['+', '-', '*', '/', '^']
     operator = None
     
@@ -14,7 +11,6 @@ def myCalculator(inputString):
         print("Error! Nieznany operator")
         return
     
-    # Podziel ciąg na liczby
     parts = inputString.split(operator)
     num1 = float(parts[0])
     num2 = float(parts[1])
@@ -42,7 +38,6 @@ def printCalculation(num1, operator, num2):
     
     print(num1, ' ', operator, ' ', num2, ' = ', result)
 
-# Wprowadź tutaj!
 inputString = input("EG.'1+2': ")
 
 myCalculator(inputString)
